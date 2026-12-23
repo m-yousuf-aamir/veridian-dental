@@ -130,5 +130,5 @@ This repository is ready for zero-configuration import into **Vercel**:
 Licensed under the [MIT License](LICENSE).
 
 <p>
-  <strong>Engineered by <a href="https://neurocardio.app">NeuroCardio</a></strong>
+  <strong>Engineered by <a href="https://neurocardio.app">NeuroCardio</a></strong> — Founded &amp; Architected by <strong>Dr. Syed M. Yousuf Aamir</strong> (<a href="https://github.com/m-yousuf-aamir">M. Yousuf Aamir</a>)
 </p>
