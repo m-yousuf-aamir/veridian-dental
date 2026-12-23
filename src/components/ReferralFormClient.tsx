@@ -165,6 +165,10 @@ export function ReferralFormClient() {
       onSubmit={handleSubmit}
       className="rounded-sm border border-hairline bg-card p-6 sm:p-10 space-y-10"
     >
+      <p className="rounded-sm border border-hairline/70 bg-subtle/50 px-4 py-2.5 text-xs text-ink-muted">
+        Concept showcase only — please use fictional details; no real clinical appointments are scheduled.
+      </p>
+
       {/* Section 1: Referring Clinician */}
       <div className="space-y-5">
         <p className="eyebrow text-brass">01 · Referring Clinician</p>

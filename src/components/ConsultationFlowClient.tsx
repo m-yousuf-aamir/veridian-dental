@@ -232,6 +232,10 @@ export function ConsultationFlowClient() {
       onSubmit={handleSubmit}
       className="grid grid-cols-1 gap-10 lg:grid-cols-12"
     >
+      <p className="lg:col-span-12 rounded-sm border border-hairline/70 bg-subtle/50 px-4 py-2.5 text-xs text-ink-muted">
+        Concept showcase only — please use fictional details; no real clinical appointments are scheduled.
+      </p>
+
       {/* Left Interactive Booking Steps */}
       <div className="lg:col-span-8 space-y-10">
         {/* Step 1: Clinician Selector */}
