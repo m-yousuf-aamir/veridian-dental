@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf9f6;
+  --bg-subtle: #f2efe9;
+  --bg-card: #ffffff;
+  --bg-elevated: #f6f4ef;
+  --ink-primary: #172022;
+  --ink-secondary: #465356;
+  --ink-muted: #566165;
+  --brand-primary: #122b2e;
+  --brand-primary-hover: #1b3d42;
+  --brand-primary-fg: #faf9f6;
+  --accent-brass: #7d6237;
+  --accent-brass-decorative: #a58654;
+  --accent-brass-soft: rgba(165, 134, 84, 0.13);
+  --border-hairline: rgba(18, 43, 46, 0.12);
+  --border-strong: rgba(18, 43, 46, 0.24);
+  --surface-overlay: rgba(250, 249, 246, 0.86);
+  --scrollbar-track: #f2efe9;
+  --scrollbar-thumb: rgba(18, 43, 46, 0.28);
+  --scrollbar-thumb-hover: rgba(125, 98, 55, 0.65);
+  color-scheme: light;
+}
+
+.dark {
+  --bg-canvas: #0c1618;
+  --bg-subtle: #101e21;
+  --bg-card: #132226;
+  --bg-elevated: #182b30;
+  --ink-primary: #f3f0ea;
+  --ink-secondary: #c2cac9;
+  --ink-muted: #8ea0a3;
+  --brand-primary: #6fa8ac;
+  --brand-primary-hover: #83b9bd;
+  --brand-primary-fg: #0c1618;
+  --accent-brass: #c5a670;
+  --accent-brass-decorative: #c5a670;
+  --accent-brass-soft: rgba(197, 166, 112, 0.15);
+  --border-hairline: rgba(243, 240, 234, 0.11);
+  --border-strong: rgba(243, 240, 234, 0.24);
+  --surface-overlay: rgba(12, 22, 24, 0.86);
+  --scrollbar-track: #0c1618;
+  --scrollbar-thumb: rgba(111, 168, 172, 0.34);
+  --scrollbar-thumb-hover: rgba(197, 166, 112, 0.72);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-subtle: var(--bg-subtle);
+  --color-card: var(--bg-card);
+  --color-elevated: var(--bg-elevated);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-brand: var(--brand-primary);
+  --color-brand-hover: var(--brand-primary-hover);
+  --color-brand-fg: var(--brand-primary-fg);
+  --color-brass: var(--accent-brass);
+  --color-brass-soft: var(--accent-brass-soft);
+  --color-hairline: var(--border-hairline);
+  --color-hairline-strong: var(--border-strong);
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-outfit), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+/* Theme-matched architectural scrollbars across Firefox and Chromium/WebKit */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 9999px;
+  border: 2px solid var(--scrollbar-track);
+  transition: background-color 0.2s ease;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+*::-webkit-scrollbar-corner {
+  background: var(--scrollbar-track);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--accent-brass-decorative);
+  color: #faf9f6;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+  font-variant-numeric: lining-nums;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  line-height: 1.15;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Custom subtle range slider styling */
+input[type="range"].veridian-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].veridian-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--border-strong);
+}
+
+input[type="range"].veridian-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: var(--brand-primary);
+  border: 2px solid var(--bg-canvas);
+  margin-top: -9px;
+  box-shadow: 0 0 0 1px var(--brand-primary);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+input[type="range"].veridian-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].veridian-range::-moz-range-track {
+  height: 2px;
+  background: var(--border-strong);
+}
+
+input[type="range"].veridian-range::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: var(--brand-primary);
+  border: 2px solid var(--bg-canvas);
+  box-shadow: 0 0 0 1px var(--brand-primary);
+}
